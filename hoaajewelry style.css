@@ -1,0 +1,496 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* Tính cả padding và border vào tổng chiều rộng */
+}
+body {
+  margin: 0;
+  background-color: #f6f2ec; /* MÀU NỀN CHÍNH: Kem sáng ấm áp */
+  color: #2e2218;            /* MÀU CHỮ CHÍNH: Nâu espresso đậm */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #9a6b2f; /* MÀU LINK CHỮ: Vàng đồng */
+}
+
+a:hover {
+  color: #734c1c; /* MÀU LINK KHI RÊ CHUỘT: Nâu đậm hơn */
+}
+
+/* =========================================================
+   2. THANH HEADER & MENU ĐIỀU HƯỚNG (BỐ CỤC NGANG)
+   ========================================================= */
+.topbar {
+  display: flex;                  /* BỐ CỤC: Xếp logo và menu trên 1 hàng ngang */
+  justify-content: space-between; /* Dàn logo sang trái, menu sang phải */
+  align-items: center;
+  padding: 18px 6%;
+  background-color: #fbf8f4; /* MÀU NỀN HEADER: Kem nhạt */
+  border-bottom: 1px solid #e4d8c8; /* MÀU VIỀN DƯỚI HEADER */
+}
+
+.brand {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 22px;
+  letter-spacing: 3px;
+  color: #2e2218; /* MÀU CHỮ LOGO */
+  text-decoration: none;
+}
+
+nav {
+  display: flex; /* BỐ CỤC: Các mục menu xếp ngang */
+  gap: 24px;     /* Khoảng cách giữa các mục menu */
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #3d2d1f; /* MÀU CHỮ MENU */
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #9a6b2f; /* MÀU CHỮ MENU KHI RÊ CHUỘT */
+}
+
+/* =========================================================
+   3. KHUNG BAO NỘI DUNG CHÍNH & TIÊU ĐỀ
+   ========================================================= */
+.container {
+  max-width: 1080px; /* BỐ CỤC: Giới hạn chiều rộng nội dung tối đa */
+  margin: 0 auto;    /* Căn giữa trang */
+  padding: 0 24px;
+}
+/* =========================================================
+   KHỐI BANNER ĐẦU TRANG (ĐÃ GẮN .hero-bg HIỆN ẢNH NỀN)
+   ========================================================= */
+.hero-banner {
+  position: relative;
+  background-color: #2e2218; /* MÀU NỀN NÂU DỰ PHÒNG: Giữ chữ luôn nổi rõ */
+  min-height: 440px;           /* BỐ CỤC: Chiều cao khung banner */
+  border-radius: 16px;         /* BỐ CỤC: Bo tròn 4 góc banner */
+  margin: 24px 0 36px;         /* BỐ CỤC: Khoảng cách trên/dưới banner */
+  padding: 48px 24px;
+  overflow: hidden;            /* Cắt gọn phần ảnh thừa theo góc bo tròn */
+  display: flex;               /* BỐ CỤC: Căn giữa khối chữ */
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-bg {
+  position: absolute;          /* Đặt ảnh nằm chìm làm nền */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;           /* Phủ kín khung mà không méo ảnh */
+  opacity: 0.45;               /* ĐỘ RÕ CỦA ẢNH: Tăng lên 0.6 nếu muốn ảnh sáng hơn */
+  z-index: 1;
+}
+h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 27px;
+  margin-bottom: 10px;
+  color: #2e2218;              /* MÀU TIÊU ĐỀ H2 CÁC PHẦN DƯỚI */
+}
+
+h3 {
+  margin-top: 24px;
+  color: #3d2d1f;              /* MÀU TIÊU ĐỀ H3 CÁC PHẦN DƯỚI */
+}
+
+
+/* =========================================================
+   4. NÚT BẤM CHÍNH
+   ========================================================= */
+.primary-link,
+button,
+.btn-submit {
+  display: inline-block;
+  background-color: #9a6b2f; /* MÀU NỀN NÚT: Vàng nâu sang trọng */
+  color: #ffffff;            /* MÀU CHỮ TRÊN NÚT: Trắng */
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 8px;        /* BỐ CỤC: Bo góc nút */
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.primary-link:hover,
+button:hover,
+.btn-submit:hover {
+  background-color: #78501f; /* MÀU NÚT KHI RÊ CHUỘT: Nâu trầm hơn */
+  cursor: pointer;
+}
+
+.primary-link {
+  text-decoration: none;
+}
+
+/* =========================================================
+   5. KHỐI HÌNH ẢNH SẢN PHẨM (DÀN HÀNG NGANG)
+   ========================================================= */
+.product-visual {
+  margin: 20px 0;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #fbf8f4; /* MÀU NỀN KHUNG ẢNH */
+  padding: 16px;
+  border: 1px solid #e4d8c8; /* MÀU VIỀN KHUNG ẢNH */
+  display: flex;               /* BỐ CỤC: Dàn các ảnh nằm ngang */
+  flex-wrap: wrap;             /* Cho phép xuống dòng nếu thiếu chỗ */
+  justify-content: center;
+  gap: 14px;                   /* Khoảng cách giữa các ảnh */
+}
+
+.product-visual img {
+  display: block;
+  flex: 1 1 280px; /* BỐ CỤC: Độ rộng linh hoạt cho từng ảnh */
+  width: 100%;
+  height: 310px;   /* BỐ CỤC: Chiều cao cố định của ảnh */
+  object-fit: cover; /* Cắt ảnh vừa khung mà không bị méo */
+  border-radius: 12px;
+}
+
+.product-visual figcaption {
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+  color: #6e5c4a; /* MÀU CHỮ CHÚ THÍCH ẢNH */
+}
+
+/* =========================================================
+   6. KHỐI 3 CỘT ĐẶC ĐIỂM NỔI BẬT
+   ========================================================= */
+.features,
+.features-item {
+  display: grid;                  /* BỐ CỤC: Chia lưới */
+  grid-template-columns: repeat(3, 1fr); /* BỐ CỤC: 3 cột đều nhau */
+  gap: 16px;                      /* Khoảng cách giữa 3 ô */
+  margin: 24px 0;
+}
+
+.features article,
+.features-item article {
+  padding: 20px;
+  border: 1px solid #dfcfae; /* MÀU VIỀN Ô ĐẶC ĐIỂM */
+  border-radius: 12px;
+  background-color: #fbf8f4; /* MÀU NỀN Ô ĐẶC ĐIỂM */
+  box-shadow: 0 2px 8px rgba(138, 97, 42, 0.05);
+}
+
+.features article h2,
+.features article h3,
+.features-item article h2,
+.features-item article h3 {
+  color: #8b5a1e; /* MÀU TIÊU ĐỀ TRONG TỪNG Ô */
+  margin-top: 0;
+}
+
+/* =========================================================
+   7. BẢNG THÔNG SỐ SẢN PHẨM
+   ========================================================= */
+.spec-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: #fbf8f4; /* MÀU NỀN BẢNG */
+  border: 1px solid #e4d8c8; /* MÀU VIỀN BẢNG */
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 24px 0;
+}
+
+.spec-table th,
+.spec-table td {
+  border: none;
+  border-bottom: 1px solid #ece2d4; /* MÀU ĐƯỜNG KẺ NGANG */
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.spec-table th + th,
+.spec-table td + td {
+  border-left: 1px solid #ece2d4; /* MÀU ĐƯỜNG KẺ DỌC */
+}
+
+.spec-table thead {
+  background-color: #efe5d6; /* MÀU NỀN HÀNG TIÊU ĐỀ BẢNG */
+  color: #2e2218;
+}
+
+.spec-table tbody tr:last-child td {
+  border-bottom: none;
+}
+/* =========================================================
+   8. KHU VỰC FORM ĐẶT HÀNG (2 CỘT TRÁI - PHẢI CÂN ĐỐI)
+   ========================================================= */
+.order-grid-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 cột trái - phải bằng nhau */
+  gap: 32px;
+  align-items: start;
+  margin: 28px 0;
+}
+
+.order-grid-2col .order-section {
+  margin: 0;
+}
+
+.order-form {
+  background-color: #fbf8f4;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #e4d8c8;
+}
+
+.form-group {
+  margin-top: 12px;
+}
+
+.order-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #3d2d1f;
+}
+
+.form-group label {
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+.order-form input:not([type="radio"]):not([type="checkbox"]),
+.order-form select,
+.order-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbb9a1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #2e2218;
+  box-sizing: border-box;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+  outline: none;
+  border-color: #9a6b2f;
+}
+
+fieldset {
+  border: 1px solid #e2d5c3;
+  border-radius: 8px;
+  margin-top: 16px;
+  padding: 12px 16px;
+  background-color: #f6f2ec;
+}
+
+fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  margin-right: 16px;
+  font-weight: normal;
+}
+
+.order-form .agree {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-weight: normal;
+}
+
+.order-form button,
+.order-form .btn-submit {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #9a6b2f;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.order-form button:hover,
+.order-form .btn-submit:hover {
+  background-color: #825824;
+}
+
+.form-note {
+  color: #6e5c4a;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+  .order-grid-2col {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================================================
+   9. KHOẢNG CÁCH SECTION & CHÂN TRANG (FOOTER 4 CỘT)
+   ========================================================= */
+.section {
+  padding: 40px 0; /* BỐ CỤC: Khoảng cách trên/dưới giữa các phần */
+}
+
+.policies {
+  border-top: 1px solid #e4d8c8;
+}
+
+.footer {
+  padding: 24px;
+  background-color: #231912; /* MÀU NỀN FOOTER ĐƠN: Nâu socola đậm */
+  color: #f6f2ec;
+  text-align: center;
+}
+
+.footer-wrapper {
+  margin-top: 40px;
+  padding: 40px 24px 20px;
+  background-color: #231912; /* MÀU NỀN FOOTER 4 CỘT: Nâu socola đậm */
+  color: #f6f2ec;            /* MÀU CHỮ CHUNG TRONG FOOTER */
+}
+
+.footer-grid {
+  max-width: 1080px;
+  margin: 0 auto 24px;
+  display: grid;                          /* BỐ CỤC: Chia lưới chân trang */
+  grid-template-columns: 1.6fr 1fr 1.1fr 1.3fr; /* BỐ CỤC: 4 cột chân trang */
+  gap: 28px;
+}
+
+.newsletter-col h2 {
+  font-size: 22px;
+  color: #f5deb3; /* MÀU TIÊU ĐỀ CỘT ĐĂNG KÝ EMAIL: Vàng kem */
+  margin-top: 0;
+}
+
+.newsletter-col p {
+  font-size: 13px;
+  color: #dfd3c3; /* MÀU ĐOẠN MÔ TẢ CỘT EMAIL */
+}
+
+.newsletter-box {
+  display: flex; /* BỐ CỤC: Ô email và nút gửi nằm ngang */
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.newsletter-box input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #8c6b43;
+  border-radius: 8px;
+  background-color: #fbf8f4;
+  color: #2e2218;
+}
+
+.newsletter-box button {
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.social-links {
+  display: flex; /* BỐ CỤC: Các icon mạng xã hội xếp ngang */
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.social-links a {
+  color: #e6c288; /* MÀU LINK MẠNG XÃ HỘI */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.social-links a:hover {
+  color: #ffffff;
+}
+
+.footer-col h3 {
+  margin-top: 0;
+  font-size: 15px;
+  color: #f5deb3; /* MÀU TIÊU ĐỀ CÁC CỘT FOOTER */
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.footer-col a {
+  color: #dfd3c3; /* MÀU LINK TRONG FOOTER */
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #f5deb3;
+  text-decoration: underline;
+}
+
+.footer-col p {
+  font-size: 13px;
+  color: #dfd3c3; /* MÀU NỘI DUNG ĐỊA CHỈ / LIÊN HỆ */
+  margin: 0 0 10px;
+}
+
+.footer-bottom {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(245, 222, 179, 0.2);
+  text-align: center;
+  font-size: 12px;
+  color: #bfa98e; /* MÀU CHỮ BẢN QUYỀN CUỐI CÙNG */
+}
+
+/* =========================================================
+   10. RESPONSIVE (CO GIÃN BỐ CỤC CHO MÀN HÌNH NHỎ / ĐIỆN THOẠI)
+   ========================================================= */
+@media (max-width: 820px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr; /* BỐ CỤC: Tablet chuyển 4 cột thành 2 cột */
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    flex-direction: column; /* BỐ CỤC: Điện thoại xếp logo và menu dọc */
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hero,
+  .order-section {
+    grid-template-columns: 1fr; /* BỐ CỤC: Chuyển từ 2 cột về 1 cột dọc */
+  }
+
+  .features,
+  .features-item {
+    grid-template-columns: 1fr; /* BỐ CỤC: Chuyển từ 3 cột về 1 cột dọc */
+  }
+
+  .hero {
+    gap: 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr; /* BỐ CỤC: Điện thoại chuyển footer về 1 cột */
+  }
+}

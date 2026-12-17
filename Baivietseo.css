@@ -1,0 +1,240 @@
+/* CSS RIÊNG CHO BÀI VIẾT CHUẨN SEO - HOA JEWELRY */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.baiviet-page {
+  margin: 0;
+  background-color: #f6f2ec;
+  color: #2e2218;
+  font-family: 'Be Vietnam Pro', 'Segoe UI', Roboto, Arial, sans-serif;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+.baiviet-wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 24px 52px;
+}
+
+.baiviet-back {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #9a6b2f;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.baiviet-back:hover {
+  color: #734c1c;
+  text-decoration: underline;
+}
+
+/* KHUNG BÀI VIẾT CHÍNH */
+.seo-article {
+  scroll-margin-top: 24px;
+  background-color: #fbf8f4;
+  border: 1px solid #e4d8c8;
+  border-radius: 16px;
+  padding: 36px 34px;
+  box-shadow: 0 4px 18px rgba(46, 34, 24, 0.04);
+}
+
+/* LINK NỘI BỘ TRONG BÀI VIẾT */
+.seo-article p a,
+.seo-article li a,
+.seo-figure figcaption a {
+  color: #9a6b2f;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.seo-article p a:hover,
+.seo-article li a:hover,
+.seo-figure figcaption a:hover {
+  color: #734c1c;
+}
+
+/* PHẦN ĐẦU BÀI & MỞ BÀI */
+.seo-kicker {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #9a6b2f;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.seo-article h1 {
+  font-family: 'Be Vietnam Pro', 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 18px;
+  color: #2e2218;
+}
+
+.seo-intro {
+  background-color: #f6f2ec;
+  border-left: 4px solid #9a6b2f;
+  padding: 16px 20px;
+  border-radius: 0 12px 12px 0;
+  margin-bottom: 28px;
+  color: #3d2d1f;
+}
+
+.seo-intro p {
+  margin: 0 0 10px;
+}
+
+.seo-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* CÁC MỤC THÂN BÀI (3 MỤC) */
+.seo-section {
+  padding-top: 16px;
+  margin-bottom: 32px;
+  border-top: 1px solid #ece2d4;
+}
+
+.seo-article h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2e2218;
+  margin: 0 0 12px;
+}
+
+.seo-article h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #8b5a1e;
+  margin: 8px 0 8px;
+}
+
+.seo-short-desc {
+  font-style: italic;
+  color: #4b3929;
+  margin: 0 0 16px;
+}
+
+/* HÌNH ẢNH TRONG BÀI (KHÔNG KHUNG VIỀN, ĐỦ CHIỀU RỘNG & KHÔNG CẮT ẢNH) */
+.seo-figure {
+  margin: 18px 0 22px;
+  padding: 0;
+}
+
+.seo-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.seo-figure figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6e5c4a;
+  text-align: center;
+}
+
+/* DANH SÁCH TÍNH NĂNG & ƯU NHƯỢC ĐIỂM */
+.seo-list {
+  padding-left: 20px;
+  margin: 12px 0 16px;
+}
+
+.seo-list li {
+  margin-bottom: 8px;
+}
+
+.pros-cons-box {
+  background-color: #f6f2ec;
+  border: 1px solid #e2d5c3;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 14.5px;
+}
+
+.pros-cons-box p {
+  margin: 0 0 6px;
+}
+
+.pros-cons-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* KẾT BÀI, CTA & BÀI VIẾT LIÊN QUAN */
+.seo-conclusion {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 2px solid #e4d8c8;
+}
+
+.seo-open-question {
+  background-color: #f6f2ec;
+  padding: 16px 18px;
+  border-radius: 10px;
+  border: 1px dashed #cbb9a1;
+  color: #2e2218;
+  margin: 18px 0 22px;
+}
+
+.seo-cta-box {
+  padding: 20px 22px;
+  border-radius: 12px;
+  background-color: #efe5d6;
+  border: 1px solid #dccab2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.seo-cta-box p {
+  margin: 0;
+  font-weight: 600;
+  color: #2e2218;
+}
+
+.seo-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.seo-btn {
+  display: inline-block;
+  background-color: #9a6b2f;
+  color: #ffffff !important;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.seo-btn:hover {
+  background-color: #78501f;
+}
+
+.seo-btn-outline {
+  display: inline-block;
+  background-color: #fbf8f4;
+  color: #8b5a1e !important;
+  border: 1px solid #9a6b2f;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition:
